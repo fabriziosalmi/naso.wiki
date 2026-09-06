@@ -1,0 +1,1 @@
+NASO · [Documentation](https://fabriziosalmi.github.io/naso/) · [LEGAL.md](https://github.com/fabriziosalmi/naso/blob/main/LEGAL.md) · [SECURITY.md](https://github.com/fabriziosalmi/naso/blob/main/SECURITY.md) · AGPL-3.0 · Defensive and authorised use only
